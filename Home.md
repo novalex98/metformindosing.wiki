@@ -28,7 +28,7 @@ Two major parts:
 		2) We may approximate that blood glucose is only affected
 		by metformin, and eating (F). We already know how to take
 		account for the reductive effect of metformin. We can assume
-		that patient has a regular pattern for eating, and during in
+		that patient has a regular pattern of eating, and during in
 		the course of eating, his blood glucose is added instantaneously,
 		or is increasing with at a constant rate; so we need another
 		pulse wave train. 
@@ -41,5 +41,5 @@ Two major parts:
 		3) We may compare the pattern of glucose with its normal range.
 		(On the same plot)
 	
-	    4) We do not need to consider insulin.
+	        4) We do not need to consider insulin.
 				
